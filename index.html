@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Каталог Гаджетів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Каталог Гаджетів</h1>
+    <div class="search-box">
+        <label for="filterInput">Пошук:</label>
+        <input type="text" id="filterInput" placeholder="Пошук за назвою...">
+    </div>
+</header>
+
+<main class="catalog" id="catalog">
+    <article class="card" data-name="Смартфон">
+        <div class="card-icon">📱</div>
+        <h3>Смартфон</h3>
+        <p class="price">20 000 грн</p>
+        <button class="buy-btn" onclick="showAlert('Смартфон')">Купити</button>
+    </article>
+
+    <article class="card" data-name="Ноутбук">
+        <div class="card-icon">💻</div>
+        <h3>Ноутбук</h3>
+        <p class="price">45 000 грн</p>
+        <button class="buy-btn" onclick="showAlert('Ноутбук')">Купити</button>
+    </article>
+
+    <article class="card" data-name="Планшет">
+        <div class="card-icon">📟</div>
+        <h3>Планшет</h3>
+        <p class="price">15 000 грн</p>
+        <button class="buy-btn" onclick="showAlert('Планшет')">Купити</button>
+    </article>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 TechCatalog. Створено для навчального проєкту.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
